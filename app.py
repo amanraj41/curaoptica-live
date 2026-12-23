@@ -956,7 +956,7 @@ def render_tab3_studio(ctrl: Dict[str, Any]) -> None:
     up_col, samp_col = st.columns([1.6, 1.2])
     with up_col:
         uploaded_file = st.file_uploader("Upload Retinal Fundus Photograph (.png / .jpg / .jpeg)", type=["png", "jpg", "jpeg"])
-    sample_files = sorted([p for p in Path("samples").glob("*") if p.suffix.lower() in {".png", ".jpg", ".jpeg"}]) if Path("samples").exists() else []
+    sample_files = sorted([p for p in Path("samples_v2").glob("*") if p.suffix.lower() in {".png", ".jpg", ".jpeg"}]) if Path("samples_v2").exists() else []
     with samp_col:
         sample_choice = st.selectbox(
             "Or Pick Preloaded Sample (./samples/)",
@@ -970,7 +970,7 @@ def render_tab3_studio(ctrl: Dict[str, Any]) -> None:
         raw_rgb = np.array(Image.open(uploaded_file).convert("RGB"))
         src_label = uploaded_file.name
     elif sample_choice != "-- None (Use Uploaded File) --":
-        chosen_p = Path("samples") / sample_choice
+        chosen_p = Path("samples_v2") / sample_choice
         if chosen_p.exists():
             raw_rgb = np.array(Image.open(chosen_p).convert("RGB"))
             src_label = chosen_p.name
