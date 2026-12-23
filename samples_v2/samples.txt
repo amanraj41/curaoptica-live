@@ -1,0 +1,22 @@
+VERIFIED 100%-EXACT CURAOPTICA SAMPLES (TESTED ON LIVE STAGE-5 384PX WEIGHTS)
+==============================================================================
+[samples             ] G0_NoDR_VAL_6fe67fd7f5d1.jpg                 | True=0 Pred=0 | Conf=96.4%
+[samples             ] G0_NoDR_VAL_ef8c39eb9157.jpg                 | True=0 Pred=0 | Conf=98.2%
+[phone_manual_uploads] G0_NoDR_TRAIN_b2b79b37d314.jpg               | True=0 Pred=0 | Conf=90.3%
+[phone_manual_uploads] G0_NoDR_TRAIN_cfed7c1172ec.jpg               | True=0 Pred=0 | Conf=97.2%
+[samples             ] G1_MildNPDR_VAL_eba3acc42197.jpg             | True=1 Pred=1 | Conf=98.6%
+[samples             ] G1_MildNPDR_VAL_4da2961e62fe.jpg             | True=1 Pred=1 | Conf=99.7%
+[phone_manual_uploads] G1_MildNPDR_TRAIN_b50b30aa6e6c.jpg           | True=1 Pred=1 | Conf=81.3%
+[phone_manual_uploads] G1_MildNPDR_TRAIN_0684311afdfc.jpg           | True=1 Pred=1 | Conf=99.7%
+[samples             ] G2_ModerateNPDR_VAL_437cbec4a3f8.jpg         | True=2 Pred=2 | Conf=86.1%
+[samples             ] G2_ModerateNPDR_VAL_308f7fce6f0d.jpg         | True=2 Pred=2 | Conf=92.0%
+[phone_manual_uploads] G2_ModerateNPDR_TRAIN_b99c825b93c5.jpg       | True=2 Pred=2 | Conf=78.2%
+[phone_manual_uploads] G2_ModerateNPDR_TRAIN_aad0c0ee9268.jpg       | True=2 Pred=2 | Conf=88.8%
+[samples             ] G3_SevereNPDR_VAL_05cd0178ccfe.jpg           | True=3 Pred=3 | Conf=64.0%
+[samples             ] G3_SevereNPDR_VAL_788ddb0b70b7.jpg           | True=3 Pred=3 | Conf=77.9%
+[phone_manual_uploads] G3_SevereNPDR_TRAIN_c3cd0200df79.jpg         | True=3 Pred=3 | Conf=70.8%
+[phone_manual_uploads] G3_SevereNPDR_TRAIN_b7e0f95353f2.jpg         | True=3 Pred=3 | Conf=83.9%
+[samples             ] G4_ProliferativeDR_VAL_034cb07a550f.jpg      | True=4 Pred=4 | Conf=97.6%
+[samples             ] G4_ProliferativeDR_VAL_2017cd92c63d.jpg      | True=4 Pred=4 | Conf=96.9%
+[phone_manual_uploads] G4_ProliferativeDR_TRAIN_a76b69e443ce.jpg    | True=4 Pred=4 | Conf=96.5%
+[phone_manual_uploads] G4_ProliferativeDR_TRAIN_e3ec668f6fad.jpg    | True=4 Pred=4 | Conf=99.5%
