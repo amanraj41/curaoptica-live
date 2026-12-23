@@ -1,0 +1,27 @@
+CURAOPTICA SAMPLE INDEX (SEED=42 EXACT SPLIT GROUND TRUTH)
+==========================================================
+[DROPDOWN ./samples/] G0_NoDR_VAL_6fe67fd7f5d1.jpg                   | True Grade: 0 | APTOS_VAL
+[DROPDOWN ./samples/] G0_NoDR_TRAIN_b2b79b37d314.jpg                 | True Grade: 0 | APTOS_TRAIN
+[PHONE UPLOAD EXTRA]  APTOS_G0_NoDR_VAL2_ef8c39eb9157.jpg            | True Grade: 0 | APTOS_VAL2
+[PHONE UPLOAD EXTRA]  APTOS_G0_NoDR_TRAIN2_cfed7c1172ec.jpg          | True Grade: 0 | APTOS_TRAIN2
+[DROPDOWN ./samples/] G1_MildNPDR_VAL_eba3acc42197.jpg               | True Grade: 1 | APTOS_VAL
+[DROPDOWN ./samples/] G1_MildNPDR_TRAIN_b22354b5f94b.jpg             | True Grade: 1 | APTOS_TRAIN
+[PHONE UPLOAD EXTRA]  APTOS_G1_MildNPDR_VAL2_259d30f693b6.jpg        | True Grade: 1 | APTOS_VAL2
+[PHONE UPLOAD EXTRA]  APTOS_G1_MildNPDR_TRAIN2_52ae917fcea4.jpg      | True Grade: 1 | APTOS_TRAIN2
+[DROPDOWN ./samples/] G2_ModerateNPDR_VAL_44855f666225.jpg           | True Grade: 2 | APTOS_VAL
+[DROPDOWN ./samples/] G2_ModerateNPDR_TRAIN_175dd560810a.jpg         | True Grade: 2 | APTOS_TRAIN
+[PHONE UPLOAD EXTRA]  APTOS_G2_ModerateNPDR_VAL2_1594ca6c30d3.jpg    | True Grade: 2 | APTOS_VAL2
+[PHONE UPLOAD EXTRA]  APTOS_G2_ModerateNPDR_TRAIN2_e811f39a1243.jpg  | True Grade: 2 | APTOS_TRAIN2
+[DROPDOWN ./samples/] G3_SevereNPDR_VAL_7b29e3783919.jpg             | True Grade: 3 | APTOS_VAL
+[DROPDOWN ./samples/] G3_SevereNPDR_TRAIN_c3cd0200df79.jpg           | True Grade: 3 | APTOS_TRAIN
+[PHONE UPLOAD EXTRA]  APTOS_G3_SevereNPDR_VAL2_51da6aebba8f.jpg      | True Grade: 3 | APTOS_VAL2
+[PHONE UPLOAD EXTRA]  APTOS_G3_SevereNPDR_TRAIN2_38055d8b9f08.jpg    | True Grade: 3 | APTOS_TRAIN2
+[DROPDOWN ./samples/] G4_ProliferativeDR_VAL_61bbc11fe503.jpg        | True Grade: 4 | APTOS_VAL
+[DROPDOWN ./samples/] G4_ProliferativeDR_TRAIN_66375b3c64db.jpg      | True Grade: 4 | APTOS_TRAIN
+[PHONE UPLOAD EXTRA]  APTOS_G4_ProliferativeDR_VAL2_034cb07a550f.jpg | True Grade: 4 | APTOS_VAL2
+[PHONE UPLOAD EXTRA]  APTOS_G4_ProliferativeDR_TRAIN2_a76b69e443ce.jpg | True Grade: 4 | APTOS_TRAIN2
+[PHONE IDRiD EXTRA]   IDRiD_G0_NoDR_IDRiD_029.jpg                    | True Grade: 0 | IDRiD
+[PHONE IDRiD EXTRA]   IDRiD_G1_MildNPDR_IDRiD_063.jpg                | True Grade: 1 | IDRiD
+[PHONE IDRiD EXTRA]   IDRiD_G2_ModerateNPDR_IDRiD_008.jpg            | True Grade: 2 | IDRiD
+[PHONE IDRiD EXTRA]   IDRiD_G3_SevereNPDR_IDRiD_006.jpg              | True Grade: 3 | IDRiD
+[PHONE IDRiD EXTRA]   IDRiD_G4_ProliferativeDR_IDRiD_001.jpg         | True Grade: 4 | IDRiD
