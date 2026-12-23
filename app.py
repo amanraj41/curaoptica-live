@@ -809,7 +809,7 @@ def render_sidebar() -> Dict[str, Any]:
         cam_cutoff = st.slider("Grad-CAM Specificity Cutoff", 0.00, 0.85, 0.30, 0.05)
         cam_opacity = st.slider("Grad-CAM Overlay Opacity", 0.15, 0.85, 0.45, 0.05)
         use_tta = st.checkbox("Enable 3-View TTA (Orig + H/V Flip)", value=False)
-        use_oof = st.checkbox("Apply OOF 5D Prior Calibration", value=True)
+        use_oof = st.checkbox("Apply OOF 5D Prior Calibration", value=False)
 
         st.markdown(
             f"""
