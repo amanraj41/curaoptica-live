@@ -1,0 +1,82 @@
+{
+  "accuracy": 0.8567530695770805,
+  "macro_f1": 0.7256771006936319,
+  "weighted_f1": 0.8513075579902144,
+  "balanced_accuracy": 0.701371724348343,
+  "qwk": 0.9039859034289203,
+  "cohen_kappa_linear": 0.7810950792255774,
+  "roc_auc_ovr_macro": 0.9403574715357135,
+  "per_class_sensitivity": {
+    "grade_0_No DR": 0.9778,
+    "grade_1_Mild": 0.5541,
+    "grade_2_Moderate": 0.895,
+    "grade_3_Severe": 0.4359,
+    "grade_4_Proliferative DR": 0.6441
+  },
+  "per_class_specificity": {
+    "grade_0_No DR": 0.9785,
+    "grade_1_Mild": 0.9697,
+    "grade_2_Moderate": 0.8968,
+    "grade_3_Severe": 0.9899,
+    "grade_4_Proliferative DR": 0.9777
+  },
+  "confusion_matrix": [
+    [
+      353,
+      6,
+      2,
+      0,
+      0
+    ],
+    [
+      7,
+      41,
+      25,
+      0,
+      1
+    ],
+    [
+      1,
+      8,
+      179,
+      6,
+      6
+    ],
+    [
+      0,
+      0,
+      14,
+      17,
+      8
+    ],
+    [
+      0,
+      6,
+      14,
+      1,
+      38
+    ]
+  ],
+  "binary_dr_accuracy": 0.9781718963165075,
+  "binary_dr_f1": 0.978494623655914,
+  "referable_dr_accuracy": 0.9413369713506139,
+  "referable_dr_f1": 0.9293924466338259,
+  "within_1_grade_accuracy": 0.9590723055934516,
+  "mean_specificity": 0.9625199999999999,
+  "peak_exact_accuracy_operating_point": {
+    "strategy": "CuraOptica 5D Coordinate-Calibrated (Mean)",
+    "accuracy": 0.8567530695770805,
+    "weighted_f1": 0.8513075579902144,
+    "macro_f1": 0.7256771006936319,
+    "qwk": 0.9039859034289203,
+    "roc_auc_ovr_macro": 0.9403574715357135
+  },
+  "peak_qwk_operating_point": {
+    "strategy": "CuraOptica Mean-Simplex + Coord-Ordinal",
+    "accuracy": 0.8390177353342428,
+    "weighted_f1": 0.8365591578480983,
+    "macro_f1": 0.682397053692648,
+    "qwk": 0.9109396468517572,
+    "roc_auc_ovr_macro": 0.9403574715357135
+  }
+}
