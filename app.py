@@ -572,7 +572,8 @@ def resolve_checkpoint_file(filename: str, gdrive_id: str) -> Path:
         )
     if gdown is None:
         raise ImportError("gdown is not installed; add gdown to requirements.txt.")
-    gdown.download(id=clean_id, output=str(dest), quiet=False, fuzzy=True)
+    gdown.download(f"https://google.com{clean_id}", str(dest), quiet=False)
+
     if not dest.exists() or dest.stat().st_size < 1024:
         raise RuntimeError(f"Failed to download '{filename}' from Google Drive ID '{clean_id}'. Check share permissions.")
     return dest
