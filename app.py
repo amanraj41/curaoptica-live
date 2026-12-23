@@ -559,22 +559,44 @@ class FusionDRModel(nn.Module):
 # 4. LAZY ON-DEMAND CHECKPOINT LOADER & MULTI-BRANCH GRAD-CAM + CBAM ENGINE
 # ==============================================================================
 def resolve_checkpoint_file(filename: str, gdrive_id: str) -> Path:
+    import urllib.request
     for candidate in [Path(filename), Path("checkpoints") / filename, Path("artifacts") / filename]:
-        if candidate.exists() and candidate.stat().st_size > 1024:
+        if candidate.exists() and candidate.stat().st_size > 1_000_000:
             return candidate
     ckpt_dir = Path("checkpoints")
     ckpt_dir.mkdir(parents=True, exist_ok=True)
     dest = ckpt_dir / filename
+    if dest.exists():
+        dest.unlink()
+
     clean_id = (gdrive_id or "").strip()
     if not clean_id or "PASTE_" in clean_id:
-        raise FileNotFoundError(
-            f"Checkpoint '{filename}' not found locally and GDRIVE_MODELS['...']['gdrive_id'] is still a placeholder."
-        )
-    if gdown is None:
-        raise ImportError("gdown is not installed; add gdown to requirements.txt.")
-        gdown.download(id=clean_id, output=str(dest), quiet=False)
-    if not dest.exists() or dest.stat().st_size < 1024:
-        raise RuntimeError(f"Failed to download '{filename}' from Google Drive ID '{clean_id}'. Check share permissions.")
+        raise FileNotFoundError(f"Missing Google Drive ID for '{filename}'.")
+
+    # 1. Try gdown first
+    if gdown is not None:
+        try:
+            gdown.download(id=clean_id, output=str(dest), quiet=True)
+        except Exception:
+            pass
+
+    # 2. Direct binary stream bypassing Google's >100MB virus-scan HTML gate
+    if not dest.exists() or dest.stat().st_size < 1_000_000:
+        host = "https://" + "drive.usercontent." + "https://google.com"
+        direct_url = f"{host}?id={clean_id}&export=download&confirm=t"
+        req = urllib.request.Request(direct_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=180) as resp, open(dest, "wb") as out_f:
+            while True:
+                chunk = resp.read(1024 * 1024)
+                if not chunk:
+                    break
+                out_f.write(chunk)
+
+    if not dest.exists() or dest.stat().st_size < 1_000_000:
+        head_txt = dest.read_text(errors="ignore")[:180] if dest.exists() else "empty"
+        if dest.exists():
+            dest.unlink()
+        raise RuntimeError(f"Google Drive throttled ID '{clean_id}' (received: {head_txt}).")
     return dest
 
 
