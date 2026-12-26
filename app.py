@@ -36,7 +36,7 @@ except ImportError:
 # ==============================================================================
 # 1. TOP CONFIGURATION — PASTE YOUR GOOGLE DRIVE FILE IDs BELOW
 # ==============================================================================
-AUTHOR_NAME = "<strong>Aman Raj (1OX23CS009)</strong><br/>Aarushi Rai (1OX23CS001)<br/>"
+AUTHOR_NAME = "<strong>Aman Raj (1OX23CS009)</strong><br/><strong>Aarushi Rai (1OX23CS001)</strong><br/>"
 
 # Paste the middle File ID from each Google Drive share link ("Anyone with link"):
 # Example link: https://google.com
