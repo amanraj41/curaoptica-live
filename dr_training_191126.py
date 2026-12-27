@@ -123,9 +123,13 @@ import kagglehub
 from pathlib import Path
 import os
 
-# Paste your Kaggle token (starts with "KGAT_..." or legacy key) and username below:
-KAGGLE_TOKEN = "KGAT_9a841580da03d415b0357df51e185929"
-KAGGLE_USER  = "amanraj41"
+# Read Colab Secrets or OS env vars for Kaggle Access Tokens:
+try:
+    from google.colab import userdata
+    KAGGLE_TOKEN = userdata.get("KAGGLE_API_TOKEN")
+except Exception:
+    KAGGLE_TOKEN = os.environ.get("KAGGLE_API_TOKEN", "")
+KAGGLE_USER = os.environ.get("KAGGLE_USERNAME", "amanraj41")
 
 # Configure both the modern KGAT_ token and legacy credentials automatically
 os.environ["KAGGLE_API_TOKEN"] = KAGGLE_TOKEN
