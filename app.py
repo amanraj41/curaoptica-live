@@ -105,7 +105,7 @@ def inject_optical_theme_css() -> None:
     st.markdown(
         f"""
         <style>
-        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap');
         html, body, [class*="css"] {{
             font-family: 'Plus Jakarta Sans', sans-serif;
             color: #fef3c7;
