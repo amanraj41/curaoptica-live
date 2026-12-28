@@ -39,7 +39,7 @@ except ImportError:
 AUTHOR_NAME = "<strong>Aman Raj</strong><br/>"
 
 # Paste the middle File ID from each Google Drive share link ("Anyone with link"):
-# Example link: https://google.com
+
 GDRIVE_MODELS: Dict[str, Dict[str, Any]] = {
     "Phase 5: High-Res 384px Dual-CNN (84.72% Acc | 12x12 CBAM)": {
         "filename": "stage5_highres_384_best.pth",
@@ -105,7 +105,7 @@ def inject_optical_theme_css() -> None:
     st.markdown(
         f"""
         <style>
-        @import url('https://googleapis.com');
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
         html, body, [class*="css"] {{
             font-family: 'Plus Jakarta Sans', sans-serif;
             color: #fef3c7;
@@ -582,7 +582,7 @@ def resolve_checkpoint_file(filename: str, gdrive_id: str) -> Path:
 
     # 2. Direct binary stream bypassing Google's >100MB virus-scan HTML gate
     if not dest.exists() or dest.stat().st_size < 1_000_000:
-        host = "https://" + "drive.usercontent." + "https://google.com"
+        host = "https://drive.usercontent.google.com/download"
         direct_url = f"{host}?id={clean_id}&export=download&confirm=t"
         req = urllib.request.Request(direct_url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=180) as resp, open(dest, "wb") as out_f:
